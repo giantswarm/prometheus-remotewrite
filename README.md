@@ -27,7 +27,7 @@ https://github.com/giantswarm/config/blob/main/default/apps/prometheus-remotewri
 
 https://github.com/giantswarm/config/blob/main/installations/gauss/apps/prometheus-remotewrite/secret-values.yaml.patch
 
-See the [full reference on how to configure apps](https://docs.giantswarm.io/app-platform/app-configuration/) for more details.
+See the [full reference on how to configure apps](https://docs.giantswarm.io/tutorials/fleet-management/app-platform/app-configuration/) for more details.
 
 ## Mimir integration
 
