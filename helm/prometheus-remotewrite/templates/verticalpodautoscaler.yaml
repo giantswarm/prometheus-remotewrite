@@ -22,4 +22,4 @@ spec:
     kind: Prometheus
     name: mimir-to-grafana-cloud
   updatePolicy:
-    updateMode: Auto
+    updateMode: InPlaceOrRecreate
