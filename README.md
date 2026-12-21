@@ -1,5 +1,3 @@
-[![CircleCI](https://dl.circleci.com/status-badge/img/gh/giantswarm/prometheus-remotewrite/tree/main.svg?style=svg&circle-token=a8dd07e3519331cc58fdc3bcd57d36d9702c5f59)](https://dl.circleci.com/status-badge/redirect/gh/giantswarm/prometheus-remotewrite/tree/main)
-
 # prometheus-remotewrite chart
 
 This application provides a way to configure all Giant Swarm Prometheus servers with multiple remote write destinations.
@@ -29,7 +27,7 @@ https://github.com/giantswarm/config/blob/main/default/apps/prometheus-remotewri
 
 https://github.com/giantswarm/config/blob/main/installations/gauss/apps/prometheus-remotewrite/secret-values.yaml.patch
 
-See the [full reference on how to configure apps](https://docs.giantswarm.io/app-platform/app-configuration/) for more details.
+See the [full reference on how to configure apps](https://docs.giantswarm.io/tutorials/fleet-management/app-platform/app-configuration/) for more details.
 
 ## Mimir integration
 
@@ -50,6 +48,6 @@ More details about Prometheus remote write feature :
 - [prometheus remotewrite configuration](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#remote_write)
 - [prometheus remotewrite tuning](https://prometheus.io/docs/practices/remote_write/)
 
-[prometheus remotewrite spec]: https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api.md#remotewritespec
+[prometheus remotewrite spec]: https://prometheus-operator.dev/docs/api-reference/api/#monitoring.coreos.com/v1.RemoteWriteSpec
 [prometheus-meta-operator]: https://github.com/giantswarm/prometheus-meta-operator#remotewrite-crs
 [roadmap]: https://github.com/giantswarm/roadmap/issues/496
